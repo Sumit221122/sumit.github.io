@@ -1,0 +1,258 @@
+/* ===== RESET & BASE ===== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', Arial, sans-serif;
+  color: #222;
+  line-height: 1.6;
+  scroll-behavior: smooth;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+ul {
+  list-style: none;
+}
+
+/* ===== NAVBAR ===== */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 18px 40px;
+  background: #1f3864;
+  color: #fff;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.logo {
+  font-size: 22px;
+  font-weight: bold;
+}
+
+.logo span {
+  color: #7fa8ff;
+}
+
+.nav-links {
+  display: flex;
+  gap: 28px;
+}
+
+.nav-links a {
+  color: #fff;
+  font-weight: 500;
+  transition: color 0.2s;
+}
+
+.nav-links a:hover {
+  color: #7fa8ff;
+}
+
+.menu-btn {
+  display: none;
+  background: none;
+  border: none;
+  color: #fff;
+  font-size: 26px;
+  cursor: pointer;
+}
+
+/* ===== HERO ===== */
+.hero {
+  min-height: 90vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 40px 20px;
+  background: linear-gradient(135deg, #1f3864 0%, #2f5597 100%);
+  color: #fff;
+}
+
+.hero-content h1 {
+  font-size: 42px;
+  margin-bottom: 10px;
+}
+
+.hero-content h1 span {
+  color: #7fa8ff;
+}
+
+.hero-content h2 {
+  font-size: 22px;
+  font-weight: 400;
+  margin-bottom: 18px;
+  color: #d6e2ff;
+}
+
+.hero-content p {
+  max-width: 500px;
+  margin: 0 auto 26px auto;
+  color: #e6ecff;
+}
+
+.btn {
+  display: inline-block;
+  background: #7fa8ff;
+  color: #1f3864;
+  padding: 12px 28px;
+  border-radius: 30px;
+  font-weight: 600;
+  transition: transform 0.2s, background 0.2s;
+}
+
+.btn:hover {
+  background: #a9c4ff;
+  transform: translateY(-2px);
+}
+
+/* ===== SECTIONS ===== */
+.section {
+  padding: 70px 40px;
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+.alt-bg {
+  background: #f4f7fc;
+  max-width: 100%;
+}
+
+.alt-bg > * {
+  max-width: 1000px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.section-title {
+  text-align: center;
+  font-size: 30px;
+  color: #1f3864;
+  margin-bottom: 36px;
+  position: relative;
+}
+
+.section-title::after {
+  content: "";
+  display: block;
+  width: 60px;
+  height: 4px;
+  background: #7fa8ff;
+  margin: 10px auto 0 auto;
+  border-radius: 2px;
+}
+
+.about-text {
+  text-align: center;
+  max-width: 700px;
+  margin: 0 auto;
+  color: #444;
+}
+
+/* ===== SKILLS GRID ===== */
+.skills-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+}
+
+.skill-card {
+  background: #fff;
+  border: 1px solid #dde3ef;
+  border-radius: 10px;
+  padding: 22px 10px;
+  text-align: center;
+  font-weight: 600;
+  color: #1f3864;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.04);
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.skill-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 6px 14px rgba(31,56,100,0.15);
+}
+
+/* ===== PROJECTS GRID ===== */
+.projects-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 24px;
+}
+
+.project-card {
+  background: #fff;
+  border: 1px solid #dde3ef;
+  border-radius: 10px;
+  padding: 26px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.04);
+}
+
+.project-card h3 {
+  color: #1f3864;
+  margin-bottom: 10px;
+}
+
+/* ===== CONTACT ===== */
+.contact-info {
+  text-align: center;
+  font-size: 18px;
+  color: #333;
+}
+
+.contact-info p {
+  margin-bottom: 10px;
+}
+
+/* ===== FOOTER ===== */
+footer {
+  text-align: center;
+  padding: 20px;
+  background: #1f3864;
+  color: #cdd9f5;
+  font-size: 14px;
+}
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 768px) {
+  .nav-links {
+    position: absolute;
+    top: 60px;
+    right: 0;
+    background: #1f3864;
+    flex-direction: column;
+    width: 200px;
+    display: none;
+  }
+
+  .nav-links.show {
+    display: flex;
+  }
+
+  .nav-links li {
+    padding: 14px 20px;
+    border-top: 1px solid rgba(255,255,255,0.1);
+  }
+
+  .menu-btn {
+    display: block;
+  }
+
+  .skills-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .hero-content h1 {
+    font-size: 32px;
+  }
+}
